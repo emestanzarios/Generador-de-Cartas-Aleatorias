@@ -2,8 +2,10 @@ import "bootstrap";
 import "./style.css";
 
 function generarNumeroAzar() {
-  return Math.floor(Math.random() * 12) + 1;
-}
+  const valores = [2, 3, 4, 5, 6, 7, 8, 9, 10, "A", "J", "Q", "K"];
+  const indice = Math.floor(Math.random() * valores.length);
+  return valores[indice];
+}   
 
 function generarIconoAleatorio() {
   const iconos = [
